@@ -38,7 +38,7 @@ An enterprise-ready AI Agent built with Python, Flask, and Groq (Qwen-27B) that 
 
 &#x20;  ```bash
 
-&#x20;  git clone \[https://github.com/Bharathrayi/autonomous-sql-ai-agent.git](https://github.com/Bharathrayi/autonomous-sql-ai-agent.git)
+&#x20;  git clone \[https://github.com/Bharathrayi/text_to_sql.git](https://github.com/Bharathrayi/test_to_sql.git)
 
 &#x20;  cd autonomous-sql-ai-agent
 
